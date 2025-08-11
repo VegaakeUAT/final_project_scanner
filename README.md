@@ -12,3 +12,8 @@ This is a final project for learning Bash Scripting course, focusing on improvin
 ## Current Status
 Initial setup completed. Basic functionality to detect open ports using 'nmap' as a tool has been implemented.
 
+## Student Info
+Name: Vega Ake
+Course: NTS370
+University: University of Advanced Technology (UAT)
+Profesor: Dr. Briant Becote
